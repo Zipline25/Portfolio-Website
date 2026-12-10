@@ -1,0 +1,116 @@
+<!-- 
+ * @file projects.html
+ * @author Tristan Newey
+ * @brief projects page for my portfolio, has projects, images, and links to github repositories.
+ * @date 2026-12-10
+-->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>
+        Programming Projects
+    </title>
+    <link rel="stylesheet" href="style.css">
+    <script src="functions.js" defer></script>
+</head>
+<body class="page-projects">
+    <div class="website">
+        <div class="menu">
+            <div class="menu-header">
+                <div class="menu-title">
+                    My Programming Portfolio
+                </div>
+                <button id="menu-toggle">
+                    ☰
+                </button>
+            </div>
+            <div class="menu-links">
+                <a href="homepage.html">
+                    Home
+                </a>
+                <a href="projects.html">
+                    Projects
+                </a>
+                <a href="about.html">
+                    About Me
+                </a>
+                <a href="contact.html">
+                    Contact
+                </a>
+            </div>
+        </div>
+        <div class="content">
+            <div class="title">
+                <h1>
+                    Programming Projects
+                </h1>
+            </div>
+            <div class="projects">
+                <div class="project">
+                    <div class="project-image">
+                        <img src="media/Bounty_of_Juan.gif" alt="Bounty of Juan">
+                    </div>
+                    <div class="project-description">
+                        <h2>
+                            Bounty of Juan
+                        </h2>
+                        <p>
+                            Bounty of Juan was a project involving me and three of my classmates
+                            where we created a top-down survival game in C++. The objective of
+                            the game is simple, survive waves of enemies as they
+                            try to attack you from all sides. Your character will
+                            automatically fire their weapon to defend themselves,
+                            while you do all the moving.
+                        </p>
+                        <a href="https://github.com/JohnScarrow/Bounty_of_Juan" target="_blank" rel="noopener noreferrer">
+                            GitHub Page
+                        </a>
+                    </div>
+                </div>
+                <div class="project reverse">
+                    <div class="project-image">
+                        <img src="media/lc3tools.png" alt="Memory Game">
+                    </div>
+                    <div class="project-description">
+                        <h2>
+                            Memory Game
+                        </h2>
+                        <p>
+                            This project was made individually in assembly language using 
+                            LC-3 tools. It uses a randomized machine state to generate 
+                            a randomized sequence of letters that you have to memorize in a 
+                            short amount of time, then type back in correctly to move to the 
+                            next level.
+                        </p>
+                        <a href="https://github.com/Zipline25/LC-3-Memory-Game" target="_blank" rel="noopener noreferrer">
+                            GitHub Page
+                        </a>
+                    </div>
+                </div>
+                <div class="project">
+                    <div class="project-image">
+                        <img src="media/maze_solver.gif" alt="Maze Solver">
+                    </div>
+                    <div class="project-description">
+                        <h2>
+                            Maze Solver
+                        </h2>
+                        <p>
+                            This program was something from a previous C++ assignment where
+                            I had to recursively find the path of a maze by process of elimination.
+                            I expanded on this by using LSFML to give it a window in which you
+                            can see the maze being solved on a grid.
+                        </p>
+                        <a href="https://github.com/Zipline25/Maze-Solver" target="_blank" rel="noopener noreferrer">
+                            GitHub Page
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
